@@ -1,0 +1,2 @@
+import Link from "next/link"; import { ChevronRight } from "lucide-react";
+export function Breadcrumbs({items}:{items:{label:string;href?:string}[]}){return <nav aria-label="Breadcrumb" className="mb-8 flex flex-wrap items-center gap-1 text-sm text-slate-500"><Link href="/">Home</Link>{items.map(x=><span className="flex items-center gap-1" key={x.label}><ChevronRight size={14}/>{x.href?<Link href={x.href}>{x.label}</Link>:<span className="text-slate-700">{x.label}</span>}</span>)}</nav>}

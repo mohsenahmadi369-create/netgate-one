@@ -1,0 +1,2 @@
+export const site = { name: "Netgate Technology", url: process.env.NEXT_PUBLIC_SITE_URL || "https://netgatetechnology.com", description: "Enterprise security, network infrastructure, and intelligent building solutions in Erbil, Iraq.", phone: "+964 750 000 0000", email: "info@netgatetechnology.com", address: "Erbil, Kurdistan Region, Iraq" };
+export const nav = [{label:"Products",href:"/products"},{label:"Solutions",href:"/solutions"},{label:"Brands",href:"/brands"},{label:"Projects",href:"/projects"},{label:"Support",href:"/support"},{label:"Company",href:"/about"}];
